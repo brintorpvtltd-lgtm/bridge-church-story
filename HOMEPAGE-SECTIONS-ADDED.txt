@@ -1,0 +1,11 @@
+The following sections are now included directly on the homepage:
+
+- Who We Are
+- What We Believe
+- Meet The Team
+- Background & Information
+- What's Coming Up
+- Calendar
+- Special Events
+
+These sections are integrated into the homepage flow and connected to the top navigation menu.
